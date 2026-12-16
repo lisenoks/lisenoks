@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Semyon 👋</h1>
 
-C++&Pytohn developer interested in graphics, gamedev, algorithms and cats.
+C++&Python developer interested in graphics, gamedev, algorithms and cats.
 
 ### Tech stack
 
