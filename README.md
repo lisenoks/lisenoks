@@ -1,13 +1,6 @@
 <h1 align="center">Hi, I'm Semyon 👋</h1>
 
-
-Interested in C++, computer graphics, game development,
-algorithms and software engineering.
-
-- Developing a custom game engine with C++ and OpenGL.
-- Working on a multiplayer survival horror game in UE5.
-- Participating in competitive programming contests.
-- cats.
+C++&Pytohn developer interested in graphics, gamedev, algorithms and cats.
 
 ### Tech stack
 
