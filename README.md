@@ -22,7 +22,7 @@ C++&Python developer interested in graphics, gamedev, algorithms and cats.
 - **Game Mods** — Lua  
   Game modifications and gameplay scripting.
 
-Development updates on the game, engine and mods are shared on my [Telegram channel](t.me/DriveTeamGaming).
+Development updates on the game, engine and mods are shared on my [Telegram channel](https://t.me/DriveTeamGaming).
 
 
 ### Competitive programming
